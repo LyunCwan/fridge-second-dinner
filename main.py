@@ -1,9 +1,12 @@
-"""Push v2 after 1,316/2,206: reopen ritual kept, punch sharpened to streaming-service new-episode gag."""
+"""Your Fridge's Funniest One-Line Complaint: one line.
+
+Push v3 after round2 1,221/3,232, final 29 Dec 03:05 WIB: streaming-service gag was flat; midnight leftover audition with uncast chicken is a fresher fridge-voice complaint.
+"""
 
 import os
 
-TEXT = "I'm a fridge, not a streaming service: you've opened me four times tonight hoping the leftovers dropped a new episode."
-# gate: one line, verified locally 118/280 chars
+TEXT = "Stop auditioning the leftovers at midnight — the chicken has performed six times tonight and still hasn't been cast."
+# gate: one line, verified locally 116/280 chars
 
 
 def main() -> None:
