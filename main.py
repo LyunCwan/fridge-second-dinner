@@ -1,9 +1,9 @@
-"""Fridge complaint in its voice: 2 a.m. staring, second dinner behind pickles, leftovers change of address."""
+"""Push v2 after 1,316/2,206: reopen ritual kept, punch sharpened to streaming-service new-episode gag."""
 
 import os
 
-TEXT = 'You open me at 2 a.m., stare like I hid a second dinner behind the pickles, then close and reopen me hoping the leftovers filed a change of address.'
-# gate: <=280 one line, fridge voice, reopen ritual, change-of-address punch last; verified locally 148/280
+TEXT = "I'm a fridge, not a streaming service: you've opened me four times tonight hoping the leftovers dropped a new episode."
+# gate: one line, verified locally 118/280 chars
 
 
 def main() -> None:
